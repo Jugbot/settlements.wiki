@@ -9,7 +9,7 @@
   - [ ] farmer - harvests crops &replants
   - [ ] miner - mines blocks below some y-level
   - [ ] crafter - makes items that are in demand
-- [ ] Custom behaviors/jobs can be added via config
+- [x] Custom behaviors/jobs can be added via config
 - [ ] Needs & debuffs system:
   - [ ] food
   - [ ] sleep
