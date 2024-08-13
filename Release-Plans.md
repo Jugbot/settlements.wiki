@@ -1,18 +1,20 @@
 ### PRERELEASE POC: 
-- Custom entity able to do tasks at scale
+- [x] Custom entity able to do tasks at scale
 ### V1: 
-- Spawn chumps via block / menu minecolonies style. Chumps are spawned with a job and can be removed via the same menu.
-- Can select from a set of premade jobs that don't require zoning/building
-	- tree farmer - cuts down and replants trees
-	- farmer - harvests crops &replants
-	- miner - mines blocks below some y-level
-	- crafter - makes items that are in demand
-- Custom jobscan be added via config
-- Needs system:
-	- food
-- Simple task debugger (for development)
-- E2E testing tasks
-	- [Game Tests - Forge Documentation](https://docs.minecraftforge.net/en/1.18.x/misc/gametest/)
+- [ ] Spawn "fae" (a type of settler) using a shrine block. 
+  - [ ] In order to spawn more settlers, you must satisfy certain conditions specified in the shrine UI. For V1, this will just include having certain blocks within a radius of the shrine.
+- [ ] Access settler inventory via right-click
+- [ ] Can select from a set of premade jobs that don't require zoning/building
+  - [ ] tree farmer - cuts down and replants trees
+  - [ ] farmer - harvests crops &replants
+  - [ ] miner - mines blocks below some y-level
+  - [ ] crafter - makes items that are in demand
+- [ ] Custom behaviors/jobs can be added via config
+- [ ] Needs & debuffs system:
+  - [ ] food
+  - [ ] sleep
+- [x] Simple task debugger (for development)
+- [x] E2E testing tasks i.e. [Game Tests - Forge Documentation](https://docs.minecraftforge.net/en/1.18.x/misc/gametest/)
 ### V2
 - Builder job
 	- also repairs builds
