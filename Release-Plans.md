@@ -3,6 +3,7 @@
 ### V1: 
 - [ ] Spawn "fae" (a type of settler) using a shrine block. 
   - [ ] In order to spawn more settlers, you must satisfy certain conditions specified in the shrine UI. For V1, this will just include having certain blocks within a radius of the shrine.
+- [ ] Fae custom model
 - [ ] Access settler inventory via right-click
 - [ ] Can select from a set of premade jobs that don't require zoning/building
   - [ ] tree farmer - cuts down and replants trees
