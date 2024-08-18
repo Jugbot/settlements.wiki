@@ -35,7 +35,7 @@
 			- future builds with dynamic size e.g. roads
 ### V3 
 - Schematic editor
-- Randomaized variants
+- Randomized variants
 ### V4
 - Job editor
 ### V5 
