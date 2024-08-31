@@ -16,6 +16,8 @@
   - [ ] sleep
 - [x] Simple task debugger (for development)
 - [x] E2E testing tasks i.e. [Game Tests - Forge Documentation](https://docs.minecraftforge.net/en/1.18.x/misc/gametest/)
+### V1.5
+- [ ] Multiplayer permissions system and claims integration
 ### V2
 - Builder job
 	- also repairs builds
